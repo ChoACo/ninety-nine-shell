@@ -1,0 +1,17 @@
+build/
+.dart_tool/
+ios/
+web/
+macos/
+windows/
+linux/
+node_modules/
+__pycache__/
+venv/
+.env
+assets/images/
+*.jpg
+*.png
+*.mp4
+*.sqlite
+*.db

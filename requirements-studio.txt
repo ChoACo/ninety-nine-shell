@@ -1,0 +1,3 @@
+-r requirements.txt
+# 고품질 의류/옷걸이 알파 마스크. 미설치 시 앱은 Pillow 폴백을 사용합니다.
+rembg[cpu]>=2.0,<3

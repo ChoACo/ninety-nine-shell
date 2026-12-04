@@ -1,0 +1,4 @@
+-r requirements.txt
+# EasyOCR는 PyTorch/모델 파일 때문에 기본 EXE와 분리한 선택 설치 항목입니다.
+easyocr>=1.7,<2
+
